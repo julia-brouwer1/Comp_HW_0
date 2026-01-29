@@ -1,5 +1,5 @@
 # Movies Seen
-## Movie Name      Rating
-A New Hope         10
-Iron Man	   9
-Wicked: For Good   7
+## Movie Name      Rating     Genre     Length
+A New Hope         10         Sci-Fi	121
+Iron Man	   9          Action	126
+Wicked: For Good   7          Musical	137
